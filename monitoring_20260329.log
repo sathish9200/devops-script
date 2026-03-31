@@ -1,0 +1,16 @@
+12:25:01 - server1.log: Critical=0
+0, Error:1
+12:32:05 - server1.log: Critical=0
+0, Error:1
+12:35:33 - server1.log: Critical=0, Error:1
+12:35:33 - server2.log: Critical=1, Error:1
+!Alert: server2.log has 2 issue. Check logs now!
+12:35:33 - server3.log: Critical=2, Error:0
+!Alert: server3.log has 2 issue. Check logs now!
+Sun Mar 29 12:35:33 IST 2026 - Monitoring completed. 2 servers need attention.
+12:36:46 - server1.log: Critical=0, Error:1
+12:36:46 - server2.log: Critical=1, Error:1
+!Alert: server2.log has 2 issue. Check logs now!
+12:36:46 - server3.log: Critical=2, Error:0
+!Alert: server3.log has 2 issue. Check logs now!
+Sun Mar 29 12:36:46 IST 2026 - Monitoring completed. 2 servers need attention.
